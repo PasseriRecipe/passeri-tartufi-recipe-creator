@@ -2,9 +2,7 @@
 import OpenAI from "openai";
 import { NextResponse } from "next/server";
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-});
+
 
 const recipeSchema = {
   type: "object",
@@ -180,7 +178,17 @@ export async function POST(request: Request) {
         ? preferences.slice(0, 1000)
         : "";
 
-    const response = await openai.responses.create({
+    const openaiApiKey = process.env.OPENAI_API_KEY;
+
+if (!openaiApiKey) {
+  throw new Error("Configurazione OpenAI mancante.");
+}
+
+const openai = new OpenAI({
+  apiKey: openaiApiKey,
+});
+
+const response = await openai.responses.create({
       model: "gpt-5.4-mini",
       instructions: `
 Sei uno chef professionista e consulente gastronomico

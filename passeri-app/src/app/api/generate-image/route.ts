@@ -6,10 +6,6 @@ import { createHash } from "crypto";
 
 
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-});
-
 export async function POST(request: Request) {
   let supabase: ReturnType<typeof createClient> | null = null;
   let usageId: string | null = null;
@@ -30,12 +26,17 @@ export async function POST(request: Request) {
 
     const accessToken = authorization.slice(7);
 
-    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-    const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const openaiApiKey = process.env.OPENAI_API_KEY;
 
-    if (!supabaseUrl || !supabaseKey || !process.env.OPENAI_API_KEY) {
-      throw new Error("Configurazione server incompleta.");
-    }
+if (!supabaseUrl || !supabaseKey || !openaiApiKey) {
+  throw new Error("Configurazione server incompleta.");
+}
+
+const openai = new OpenAI({
+  apiKey: openaiApiKey,
+});
 
     // Client server autenticato con il token dell'utente
     supabase = createClient(supabaseUrl, supabaseKey, {
