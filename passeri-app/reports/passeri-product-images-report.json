@@ -1,0 +1,471 @@
+{
+  "generated_at": "2026-11-27T10:30:47.778Z",
+  "database_products": 65,
+  "website_products": 55,
+  "verified_matches": 44,
+  "unmatched": 5,
+  "ambiguous": 0,
+  "already_has_image": 6,
+  "matches": [
+    {
+      "id": "3c09df7d-5ad3-4260-a1dd-66274f333750",
+      "name": "Tartufo nero estivo intero",
+      "website_name": "INTERO NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000087_intero-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/80049-stola-rigata",
+      "category": "tartufi-conservati",
+      "website_id": "45"
+    },
+    {
+      "id": "630f122e-2fa3-4192-a5d6-bf5350c4e193",
+      "name": "Lamelle di tartufo nero estivo",
+      "website_name": "LAMELLA NERA",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000086_lamella-nera_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/lamellanera",
+      "category": "tartufi-conservati",
+      "website_id": "44"
+    },
+    {
+      "id": "6b9ab2ac-8fbb-46d3-9555-d817c7ba8e44",
+      "name": "Paté di tartufo nero estivo",
+      "website_name": "PATE NERO ESTIVO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000089_pate-nero-estivo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/patenero",
+      "category": "tartufi-conservati",
+      "website_id": "46"
+    },
+    {
+      "id": "7e284bb9-a627-409b-9b1d-6c1b83d2b3fb",
+      "name": "Salsa tartufata vegetariana 5%",
+      "website_name": "TARTUFATA NERA VEGGIE 5%",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000074_tartufata-nera-veggie-5_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/tartufata-nera-veggie-5",
+      "category": "categoria-2",
+      "website_id": "35"
+    },
+    {
+      "id": "adfd39bc-d1e8-436d-b2bc-89d8f0651285",
+      "name": "Cremosa (crema di formaggi e tartufi bianchi)",
+      "website_name": "CREMOSA",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000037_cremosa_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/cremosa-salsa",
+      "category": "categoria-2",
+      "website_id": "16"
+    },
+    {
+      "id": "424ac6d7-0d91-40b1-8f55-f20f84bc406c",
+      "name": "Salsa tartufata bianca",
+      "website_name": "TARTUFATA BIANCA",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000036_tartufata-bianca_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/tartufata-bianca",
+      "category": "categoria-2",
+      "website_id": "15"
+    },
+    {
+      "id": "495799dd-be00-4488-96d5-62bc3d4f4fb0",
+      "name": "Crema di carciofi al tartufo",
+      "website_name": "CARCIOFO NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000077_carciofo-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/carciofonero",
+      "category": "categoria-2",
+      "website_id": "37"
+    },
+    {
+      "id": "7e85762b-f624-452c-b29e-a9edec039bd2",
+      "name": "Pesto al tartufo",
+      "website_name": "PESTONERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000076_pestonero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/pestonero",
+      "category": "categoria-2",
+      "website_id": "36"
+    },
+    {
+      "id": "9258527b-48c0-46d1-870b-3162f15cd72d",
+      "name": "Olio Extra Vergine al tartufo nero",
+      "website_name": "GOCCE DI NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000025_gocce-di-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/gocce-di-nero",
+      "category": "olio",
+      "website_id": "10"
+    },
+    {
+      "id": "4e13de33-75fa-4b29-bd97-dfcff6e0d6a9",
+      "name": "Sale Himalaya al tartufo nero",
+      "website_name": "HIMALAYA AL NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000033_himalaya-al-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/himalaya-al-nero",
+      "category": "sale",
+      "website_id": "14"
+    },
+    {
+      "id": "6ff58637-3e8c-4009-a682-83b67d675d31",
+      "name": "Sale Himalaya al tartufo nero  GRINDER",
+      "website_name": "HIMALAYA AL NERO - GRINDER",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000109_himalaya-al-nero-grinder_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/sale-himalaya-al-nero-grinder",
+      "category": "sale",
+      "website_id": "13"
+    },
+    {
+      "id": "0be22a11-df9d-471c-8165-a9cf43f6f522",
+      "name": "Sale marino al tartufo bianco",
+      "website_name": "SALE AL BIANCO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000098_sale-al-bianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/sale-al-bianco",
+      "category": "sale",
+      "website_id": "53"
+    },
+    {
+      "id": "7e83a6e5-d5a8-4147-af7e-a56932eb82d5",
+      "name": "Sale marino al tartufo nero",
+      "website_name": "SALE AL NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000032_sale-al-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/sale-al-nero",
+      "category": "sale",
+      "website_id": "11"
+    },
+    {
+      "id": "9c7436b5-32df-4a23-8c5c-4dd1defc3d13",
+      "name": "Sale marino al tartufo nero GRINDER",
+      "website_name": "SALE AL NERO - GRINDER",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000111_sale-al-nero-grinder_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/sale-al-nero-grinder",
+      "category": "sale",
+      "website_id": "12"
+    },
+    {
+      "id": "262af757-fa4f-4726-89cb-33642c445273",
+      "name": "Crema Aceto Balsamico al tartufo bianco",
+      "website_name": "BALSAMICO AL BIANCO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000061_balsamico-al-bianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/balsamico-al-bianco",
+      "category": "olio",
+      "website_id": "27"
+    },
+    {
+      "id": "123ec28d-977e-4ca4-97c8-105fe77ce9d2",
+      "name": "Olio Extra Vergine al tartufo bianco",
+      "website_name": "GOCCE DI BIANCO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000030_gocce-di-bianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/gocce-di-bianco-2",
+      "category": "olio",
+      "website_id": "7"
+    },
+    {
+      "id": "c9a9e02d-c905-44a6-8d04-134c56cc4adc",
+      "name": "Spolverata al chili e  tartufo",
+      "website_name": "TRUFLER DUST CHILI & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000142_trufler-dust-chili-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-chili-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "63"
+    },
+    {
+      "id": "ce0b1d2b-f809-4307-8695-1346ff26a1d3",
+      "name": "Spolverata al curry e tartufo",
+      "website_name": "TRUFLER DUST CURRY & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000145_trufler-dust-curry-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-curry-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "64"
+    },
+    {
+      "id": "3330fe13-7319-4b1f-850f-dfb6929b55f3",
+      "name": "Spolverata al kimchi e tartufo",
+      "website_name": "TRUFLER DUST KIMCHI & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000146_trufler-dust-kimchi-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-kimchi-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "61"
+    },
+    {
+      "id": "0d72035d-ca96-4e25-87ac-f8d6e9be0582",
+      "name": "Spolverata al pesto e tartufo",
+      "website_name": "TRUFLER DUST PESTO & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000148_trufler-dust-pesto-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-pesto-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "62"
+    },
+    {
+      "id": "a44ffbe6-ee50-476d-afc1-17442c27354c",
+      "name": "Spolverata alla soia e tartufo",
+      "website_name": "TRUFLER DUST SOIA & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000150_trufler-dust-soia-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-soia-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "65"
+    },
+    {
+      "id": "d3bb9f7f-4149-47cd-b588-523524e0c97a",
+      "name": "Spolverata al tartufo nero",
+      "website_name": "TRUFLER DUST TARTUFO NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000151_trufler-dust-tartufo-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/gustonero",
+      "category": "specialita-gourmet",
+      "website_id": "52"
+    },
+    {
+      "id": "5631d569-a3a5-4c1b-9074-29a59c60e80b",
+      "name": "Spolverata al burro e  tartufo bianco",
+      "website_name": "TRUFLER DUST BURRO & TARTUFO BIANCO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000144_trufler-dust-burro-tartufo-bianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-burro-tartufo-bianco",
+      "category": "specialita-gourmet",
+      "website_id": "69"
+    },
+    {
+      "id": "3c1d5bf6-3864-47c4-944c-106bd0a4f028",
+      "name": "Tagliolini al tartufo bianco - nido",
+      "website_name": "TAGLIOLINI AL TARTUFOBIANCO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000079_tagliolini-al-tartufobianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/tagliolini-al-tartufobianco",
+      "category": "pasta-riso",
+      "website_id": "39"
+    },
+    {
+      "id": "13ee4273-b903-4b63-bb88-9be3ec16bda1",
+      "name": "Tagliolini al tartufo nero - nido",
+      "website_name": "TAGLIOLINI AL TARTUFONERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000078_tagliolini-al-tartufonero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/tagliolini-al-tartufonero",
+      "category": "pasta-riso",
+      "website_id": "38"
+    },
+    {
+      "id": "91c6e23d-23e7-41a9-afb3-aa1775df8514",
+      "name": "Riso Carnaroli al tartufo bianco pregiato",
+      "website_name": "RISO AL TARTUFOBIANCO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000080_riso-al-tartufobianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/riso-al-tartufobianco",
+      "category": "pasta-riso",
+      "website_id": "40"
+    },
+    {
+      "id": "cf7e6dd7-00de-45c9-8906-ad432c3dca02",
+      "name": "Riso Carnaroli al tartufo nero",
+      "website_name": "RISO AL TARTUFONERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000081_riso-al-tartufonero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/riso-al-tartufonero",
+      "category": "pasta-riso",
+      "website_id": "41"
+    },
+    {
+      "id": "8eaa70f3-ffaf-47a9-8b34-dabf335fde94",
+      "name": "Gnocchi al tartufo",
+      "website_name": "GNOCCHI AL NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000084_gnocchi-al-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/gnocchi-al-nero",
+      "category": "pasta-riso",
+      "website_id": "43"
+    },
+    {
+      "id": "71992982-5cf4-4843-b83a-9319f58e6d8d",
+      "name": "Polenta al tartufo nero",
+      "website_name": "POLENTA AL NERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000083_polenta-al-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/polenta-al-nero",
+      "category": "pasta-riso",
+      "website_id": "42"
+    },
+    {
+      "id": "18165d79-2547-48fe-85dc-56ae6d59358f",
+      "name": "Trufler GIN con botanica tartufo bianco pregiato",
+      "website_name": "TRUFLER GIN",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000113_trufler-gin_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-gin",
+      "category": "aperitivo-gourmet",
+      "website_id": "33"
+    },
+    {
+      "id": "57483e09-8fdc-4af2-8816-b246ab761b46",
+      "name": "Patatine al burro & tartufo bianco",
+      "website_name": "POTRUFFLE - Burro & Tartufo bianco",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000141_potruffle-burro-tartufo-bianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/potruffle-burro-tartufo-bianco",
+      "category": "aperitivo-gourmet",
+      "website_id": "71"
+    },
+    {
+      "id": "f726e9a8-2005-4118-9b09-fdca41ea526a",
+      "name": "Patatine al kimchi & tartufo nero",
+      "website_name": "POTRUFFLE - Kimchi & Tartufo nero",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000136_potruffle-kimchi-tartufo-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/potruffle-kimchi-tartufo-nero",
+      "category": "aperitivo-gourmet",
+      "website_id": "70"
+    },
+    {
+      "id": "32f24ebc-c3c5-4507-976d-0cb0f7359b58",
+      "name": "Patatine al tartufo nero",
+      "website_name": "POTRUFFLE - Tartufo nero",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000134_potruffle-tartufo-nero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/potruffle",
+      "category": "aperitivo-gourmet",
+      "website_id": "32"
+    },
+    {
+      "id": "80dd1b2c-e872-451f-9329-1087ad4a0f46",
+      "name": "Peté di olive nere al tartufo",
+      "website_name": "NEROLIVA",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000064_neroliva_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/neroliva",
+      "category": "aperitivo-gourmet",
+      "website_id": "30"
+    },
+    {
+      "id": "fa1bb023-3934-48e7-aae1-9dae1fd9c12a",
+      "name": "Crema di noci al tartufo",
+      "website_name": "NOCENERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000065_nocenero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/nocenero",
+      "category": "aperitivo-gourmet",
+      "website_id": "31"
+    },
+    {
+      "id": "3b08b8a8-7832-4334-aace-cd1dd78e438f",
+      "name": "Box Rinascimento (Burro arachidi e tartufo 55 g, Burro arachidi cioccolato e tartufo 55 g, Burro arachidi cocco e tartufo 55 g)",
+      "website_name": "RINASCIMENTO DEL GUSTO - Burri di arachidi al tartufo  (Aroma Naturale)",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000119_rinascimento-del-gusto-burri-di-arachidi-al-tartufo-aroma-naturale_415.png",
+      "product_url": "https://www.passeritartufi.it/it/rinascimento-del-gusto-burri-di-arichidi-al-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "60"
+    },
+    {
+      "id": "e8fd153d-3324-4398-b3d8-31506a0d1978",
+      "name": "Crema di lardo tartufato",
+      "website_name": "TARTULARDO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000063_tartulardo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/tartulardo",
+      "category": "specialita-gourmet",
+      "website_id": "29"
+    },
+    {
+      "id": "e8184cc1-cf7d-466a-81db-a5300cfe6121",
+      "name": "Porcini secchi",
+      "website_name": "PORCINI SECCHI",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000068_porcini-secchi_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/porcini-secchi",
+      "category": "specialita-gourmet",
+      "website_id": "34"
+    },
+    {
+      "id": "80afa0cf-b0c8-4159-b0c2-40e0ef61c2a2",
+      "name": "Perle di tartufo nero pregiato",
+      "website_name": "PERLANERA",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000099_perlanera_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/perlanera",
+      "category": "specialita-gourmet",
+      "website_id": "54"
+    },
+    {
+      "id": "eeb56a1d-d5fe-446c-9f50-8926ed0eb0a8",
+      "name": "Burro al tartufo bianco",
+      "website_name": "BURROBIANCO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000022_burrobianco_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/burro-bianco",
+      "category": "specialita-gourmet",
+      "website_id": "6"
+    },
+    {
+      "id": "fef7d67b-cb63-4326-9be7-1cbe56f4f446",
+      "name": "Burro al tartufo nero",
+      "website_name": "BURRONERO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000020_burronero_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/burro-nero",
+      "category": "specialita-gourmet",
+      "website_id": "5"
+    },
+    {
+      "id": "b07e68b7-9219-4f35-8ea9-b26a01c74f2c",
+      "name": "Spolverata al cioccolato e tartufo",
+      "website_name": "TRUFLER DUST CIOCCOLATO & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000143_trufler-dust-cioccolato-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-cioccolato-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "66"
+    },
+    {
+      "id": "09450562-b2cd-46a4-962f-aa607cf30196",
+      "name": "Spolverata al miele e tartufo",
+      "website_name": "TRUFLER DUST MIELE & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000147_trufler-dust-miele-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-miele-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "68"
+    },
+    {
+      "id": "0b0cd329-480b-4d86-b166-42ba38f6e3a5",
+      "name": "Spolverata alla vaniglia Madagascar e tartufo",
+      "website_name": "TRUFLER DUST VANIGLIA DEL MADAGASCAR & TARTUFO",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000152_trufler-dust-vaniglia-del-madagascar-tartufo_415.jpeg",
+      "product_url": "https://www.passeritartufi.it/it/trufler-dust-vaniglia-del-madagascar-tartufo",
+      "category": "specialita-gourmet",
+      "website_id": "67"
+    }
+  ],
+  "unmatched_products": [
+    {
+      "website_id": "56",
+      "name": "GUERANDE AL NERO - GRINDER",
+      "product_url": "https://www.passeritartufi.it/it/guerande-al-nero-grinder-copia",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000114_guerande-al-nero-grinder_415.jpeg",
+      "category": "sale"
+    },
+    {
+      "website_id": "25",
+      "name": "GOCCE DI BIANCO - LATTINA",
+      "product_url": "https://www.passeritartufi.it/it/gocce-di-bianco-lattina",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000059_gocce-di-bianco-lattina_415.jpeg",
+      "category": "olio"
+    },
+    {
+      "website_id": "23",
+      "name": "GOCCE DI BIANCO - SPRAY",
+      "product_url": "https://www.passeritartufi.it/it/gocce-di-bianco-spray",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000057_gocce-di-bianco-spray_415.jpeg",
+      "category": "olio"
+    },
+    {
+      "website_id": "26",
+      "name": "GOCCE DI NERO - LATTINA",
+      "product_url": "https://www.passeritartufi.it/it/gocce-di-nero-lattina",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000060_gocce-di-nero-lattina_415.jpeg",
+      "category": "olio"
+    },
+    {
+      "website_id": "24",
+      "name": "GOCCE DI NERO - SPRAY",
+      "product_url": "https://www.passeritartufi.it/it/gocce-di-nero-spray-",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000058_gocce-di-nero-spray_415.jpeg",
+      "category": "olio"
+    }
+  ],
+  "ambiguous_products": [],
+  "products_with_existing_image": [
+    {
+      "name": "Tartufo Bianchetto",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000093_tartufo-bianchetto_415.jpeg"
+    },
+    {
+      "name": "Tartufo Bianco Pregiato",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000095_tartufo-bianco-pregiato_415.jpeg"
+    },
+    {
+      "name": "Tartufo Nero Estivo",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000091_tartufo-nero-estivo_415.jpeg"
+    },
+    {
+      "name": "Tartufo Nero Pregiato",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000100_tartufo-nero-pregiato_415.png"
+    },
+    {
+      "name": "Tartufo Nero Uncinato",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000094_tartufo-nero-uncinato_415.jpeg"
+    },
+    {
+      "name": "Salsa tartufata 5%",
+      "image_url": "https://www.passeritartufi.it/content/images/thumbs/0000034_tartufata-nera_550.jpeg"
+    }
+  ]
+}
