@@ -256,26 +256,20 @@ Preferenze e richieste: ${safePreferences}
     }
 
     const recipe = JSON.parse(response.output_text);
-    
+
     return NextResponse.json({
   success: true,
   recipe,
 });
 
   } catch (error) {
-    console.error("Errore generazione ricetta:", error);
+  console.error("Errore generazione ricetta:", error);
 
-    const details =
-      error instanceof Error ? error.message : String(error);
-
-    console.error("Dettaglio errore OpenAI:", details);
-
-    return NextResponse.json(
-      {
-        error: "Non è stato possibile generare la ricetta.",
-        details,
-      },
-      { status: 500 }
-    );
-  }
+  return NextResponse.json(
+    {
+      error: "Non è stato possibile generare la ricetta.",
+    },
+    { status: 500 }
+  );
+}
 }
