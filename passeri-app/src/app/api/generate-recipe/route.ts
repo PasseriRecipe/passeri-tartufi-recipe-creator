@@ -256,6 +256,12 @@ Preferenze e richieste: ${safePreferences}
     }
 
     const recipe = JSON.parse(response.output_text);
+    
+    return NextResponse.json({
+  success: true,
+  recipe,
+});
+
   } catch (error) {
     console.error("Errore generazione ricetta:", error);
 
